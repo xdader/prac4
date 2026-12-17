@@ -33,7 +33,6 @@
 реальное, но нарушение режима (ловится в audit.py по `POWER_MAX` / `WATER_MAX` / `TEMP_MIN..TEMP_MAX`).
 
 ## 3. Блок-схема алгоритма загрузки (Mermaid)
-
 ```mermaid
 flowchart TD
     A[Открыть meters.csv, UTF-8] --> B[Пропустить строку заголовка]
